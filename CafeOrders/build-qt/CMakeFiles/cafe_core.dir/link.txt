@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcafe_core.a CMakeFiles/cafe_core.dir/cafe_core_autogen/mocs_compilation.cpp.o CMakeFiles/cafe_core.dir/src/model.cpp.o CMakeFiles/cafe_core.dir/src/storage.cpp.o CMakeFiles/cafe_core.dir/src/discount.cpp.o
+/usr/bin/ranlib libcafe_core.a

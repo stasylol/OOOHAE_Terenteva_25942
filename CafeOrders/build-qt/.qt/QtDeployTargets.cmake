@@ -1,0 +1,7 @@
+set(__QT_DEPLOY_TARGETS "cafe_core;CafeOrders;CafeOrdersGUI")
+set(__QT_DEPLOY_TARGET_cafe_core_FILE "/Users/a1/Desktop/ооп_курсовая2/CafeOrders/build-qt/libcafe_core.a")
+set(__QT_DEPLOY_TARGET_cafe_core_TYPE STATIC_LIBRARY)
+set(__QT_DEPLOY_TARGET_CafeOrders_FILE "/Users/a1/Desktop/ооп_курсовая2/CafeOrders/build-qt/CafeOrders")
+set(__QT_DEPLOY_TARGET_CafeOrders_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_CafeOrdersGUI_FILE "/Users/a1/Desktop/ооп_курсовая2/CafeOrders/build-qt/CafeOrdersGUI")
+set(__QT_DEPLOY_TARGET_CafeOrdersGUI_TYPE EXECUTABLE)

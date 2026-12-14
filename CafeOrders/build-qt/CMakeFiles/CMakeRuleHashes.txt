@@ -1,0 +1,7 @@
+# Hashes of file build rules.
+47ff364d1082fabe41646d7bdbe3c9cf CMakeFiles/CafeOrdersGUI_autogen
+47ff364d1082fabe41646d7bdbe3c9cf CMakeFiles/CafeOrders_autogen
+47ff364d1082fabe41646d7bdbe3c9cf CMakeFiles/cafe_core_autogen
+94a0989c56a6a9105611224a78a3d2df CafeOrdersGUI_autogen/timestamp
+69b0e93b7dad1871525f57c8089acef9 CafeOrders_autogen/timestamp
+5a90192da2a66fdec5cdaf2d946ea993 cafe_core_autogen/timestamp

@@ -1,0 +1,11 @@
+/Users/a1/Desktop/ооп_курсовая2/CafeOrders/build-qt/CMakeFiles/cafe_core.dir
+/Users/a1/Desktop/ооп_курсовая2/CafeOrders/build-qt/CMakeFiles/CafeOrders.dir
+/Users/a1/Desktop/ооп_курсовая2/CafeOrders/build-qt/CMakeFiles/CafeOrdersGUI.dir
+/Users/a1/Desktop/ооп_курсовая2/CafeOrders/build-qt/CMakeFiles/edit_cache.dir
+/Users/a1/Desktop/ооп_курсовая2/CafeOrders/build-qt/CMakeFiles/rebuild_cache.dir
+/Users/a1/Desktop/ооп_курсовая2/CafeOrders/build-qt/CMakeFiles/cafe_core_autogen_timestamp_deps.dir
+/Users/a1/Desktop/ооп_курсовая2/CafeOrders/build-qt/CMakeFiles/cafe_core_autogen.dir
+/Users/a1/Desktop/ооп_курсовая2/CafeOrders/build-qt/CMakeFiles/CafeOrders_autogen_timestamp_deps.dir
+/Users/a1/Desktop/ооп_курсовая2/CafeOrders/build-qt/CMakeFiles/CafeOrders_autogen.dir
+/Users/a1/Desktop/ооп_курсовая2/CafeOrders/build-qt/CMakeFiles/CafeOrdersGUI_autogen_timestamp_deps.dir
+/Users/a1/Desktop/ооп_курсовая2/CafeOrders/build-qt/CMakeFiles/CafeOrdersGUI_autogen.dir
